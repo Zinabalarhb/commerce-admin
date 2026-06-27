@@ -1,0 +1,10 @@
+{
+  "dashboard": "Dashboard",
+  "products": "Products",
+  "orders": "Orders",
+  "customers": "Customers",
+  "categories": "Categories",
+  "coupons": "Coupons",
+  "analytics": "Analytics",
+  "settings": "Settings"
+}

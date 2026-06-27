@@ -1,0 +1,13 @@
+{
+  "app": {
+    "name": "Commerce Admin"
+  },
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "search": "Search",
+    "loading": "Loading...",
+    "language": "Language",
+    "theme": "Theme"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "app": {
+    "name": "Commerce Admin"
+  },
+  "common": {
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "search": "بحث",
+    "loading": "جاري التحميل...",
+    "language": "اللغة",
+    "theme": "المظهر"
+  }
+}
